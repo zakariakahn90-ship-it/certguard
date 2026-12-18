@@ -407,10 +407,10 @@ Best,
     <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:px-6">
       <p>&copy; 2026 CertGuard. All rights reserved.</p>
       <div class="flex flex-wrap items-center gap-4">
-        <button type="button" id="footerPricingBtn" class="font-medium text-slate-600 hover:text-indigo-600 transition">Pricing</button>
-        <button type="button" data-legal="terms" class="legal-trigger font-medium text-slate-600 hover:text-indigo-600 transition">Terms of Service</button>
-        <button type="button" data-legal="privacy" class="legal-trigger font-medium text-slate-600 hover:text-indigo-600 transition">Privacy Policy</button>
-        <button type="button" data-legal="refund" class="legal-trigger font-medium text-slate-600 hover:text-indigo-600 transition">Refund Policy</button>
+        <a href="/pricing" class="font-medium text-slate-600 hover:text-indigo-600 transition">Pricing</a>
+        <a href="/terms" class="font-medium text-slate-600 hover:text-indigo-600 transition">Terms of Service</a>
+        <a href="/privacy" class="font-medium text-slate-600 hover:text-indigo-600 transition">Privacy Policy</a>
+        <a href="/refunds" class="font-medium text-slate-600 hover:text-indigo-600 transition">Refund Policy</a>
       </div>
     </div>
   </footer>
@@ -1122,7 +1122,7 @@ Best,
       document.getElementById('closeLegalModalBtn').addEventListener('click', closeLegalModal);
       document.getElementById('okLegalModalBtn').addEventListener('click', closeLegalModal);
 
-      document.getElementById('footerPricingBtn').addEventListener('click', () => {
+      const _fpb = document.getElementById('footerPricingBtn'); if (_fpb) _fpb.addEventListener('click', () => {
         const pricingTab = document.querySelector('.nav-tab[data-tab="pricing"]');
         if (pricingTab) pricingTab.click();
         window.scrollTo({ top: 0, behavior: 'smooth' });
